@@ -63,6 +63,25 @@
         ];
       };
     };
+    vicinae = {
+      enable = true;
+      package = pkgs.vicinae.overrideAttrs (oldAttrs: {
+        postPatch = (oldAttrs.postPatch or "") + ''
+          substituteInPlace src/server/src/services/keybinding/keybinding-service.hpp \
+            --replace-fail 'event->key() == Qt::Key_J;' 'event->key() == Qt::Key_N;' \
+            --replace-fail 'event->key() == Qt::Key_K;' 'event->key() == Qt::Key_P;'
+        '';
+      });
+      settings = {
+        keybinding = "vim";
+        keybinds = {
+          "action.new" = "control+shift+N";
+          "open-search-filter" = "control+shift+F";
+        };
+      };
+      systemd.enable = true;
+      enableFirefoxIntegration = true;
+    };
   };
 
   services = {
@@ -80,26 +99,6 @@
         any.path = "~/dotfiles/wallpapers";
       };
     };
-    clipse = {
-      enable = true;
-      settings = {
-        maxHistory = 1000;
-        keyBindings = {
-          up = "k";
-          down = "j";
-          nextPage = "l";
-          prevPage = "h";
-          remove = "x";
-          quit = "q,esc";
-        };
-        imageDisplay = {
-          type = "kitty";
-          scaleX = 25;
-          scaleY = 30;
-          heightCut = 4;
-        };
-      };
-    };
   };
 
   home.packages = with pkgs; [
@@ -111,7 +110,6 @@
     yt-dlp
     libqalculate
     bluetui
-    walker
     obsidian
     xournalpp
     pinta

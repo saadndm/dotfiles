@@ -18,12 +18,12 @@ hl.window_rule({
 })
 
 hl.window_rule({
-  match = { class = "^(Clipse|Impala|Bluetui|Btop|Wiremix|Yazi)" },
+  match = { class = "^(Impala|Bluetui|Btop|Wiremix|Yazi)" },
   float = true,
 })
 
 hl.window_rule({
-  match = { class = "(Clipse|Impala|Bluetui)" },
+  match = { class = "(Impala|Bluetui)" },
   size = { 622, 652 },
 })
 

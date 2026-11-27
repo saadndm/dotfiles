@@ -13,6 +13,7 @@ _: {
       ghostty.enable = false;
       kitty.enable = false;
       zen-browser.profileNames = [ "BridgeSense" ];
+      vicinae.enable = false;
     };
   };
 }

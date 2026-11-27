@@ -8,6 +8,6 @@ _: {
     ./fonts.nix
     ./getty.nix
     ./virtualisation.nix
-    ./elephant.nix
+    ./flatpak.nix
   ];
 }
