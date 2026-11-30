@@ -2,6 +2,11 @@
 {
   imports = [ inputs.nixos-plymouth.nixosModules.default ];
 
+  x-plymouth = {
+    variant = "dark";
+    brightness = 40;
+  };
+
   boot = {
     consoleLogLevel = 3;
     kernelParams = [
