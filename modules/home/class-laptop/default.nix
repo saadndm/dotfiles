@@ -7,5 +7,6 @@ _: {
     ./system.nix
     ./zen-browser.nix
     ./thunderbird.nix
+    ./flatpak.nix
   ];
 }

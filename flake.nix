@@ -81,6 +81,8 @@
     kopia = {
       url = "github:efficacy38/nixpkgs";
     };
+
+    nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
   };
 
   outputs =
