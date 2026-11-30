@@ -12,3 +12,6 @@ type = "microsoft"
 # A second account, which can be selected by changing defaultAccount above or using the devauth.account property
 [accounts.alt]
 type = "microsoft"
+
+[accounts.alt2]
+type = "microsoft"
