@@ -138,6 +138,7 @@
     wayfreeze
     slurp
     grim
+    wtype
     libreoffice-fresh
     hunspell
     hunspellDicts.uk_UA

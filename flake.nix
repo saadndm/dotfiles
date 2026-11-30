@@ -44,7 +44,7 @@
     };
 
     stylix = {
-      url = "github:nix-community/stylix";
+      url = "github:saadndm/stylix/fix/selection-colors";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -81,11 +81,6 @@
     kopia = {
       url = "github:efficacy38/nixpkgs";
     };
-
-    yazi = {
-      url = "github:sxyazi/yazi";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
   };
 
   outputs =
@@ -96,7 +91,10 @@
         config.allowUnfree = true;
         overlays = [
           (_: prev: {
-            master = inputs.nixpkgs-master.legacyPackages.${prev.system};
+            master = import inputs.nixpkgs-master {
+              system = prev.stdenv.hostPlatform.system;
+              config.allowUnfree = true;
+            };
             stable = inputs.nixpkgs-stable.legacyPackages.${prev.system};
           })
         ];
