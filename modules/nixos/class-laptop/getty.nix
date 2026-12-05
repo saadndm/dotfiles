@@ -11,6 +11,7 @@ _: {
 
   programs.fish.loginShellInit = ''
     if test (tty) = /dev/tty1
+      plymouth --wait 2>/dev/null
       exec start-hyprland >/dev/null
     end
   '';

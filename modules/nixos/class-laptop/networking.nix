@@ -1,5 +1,6 @@
 _: {
   networking.useNetworkd = true;
+  systemd.network.wait-online.enable = false;
 
   services.resolved = {
     enable = true;

@@ -1,4 +1,4 @@
-{ config, lib, ... }:
+{ config, ... }:
 
 {
   services.tailscale = {
@@ -14,18 +14,6 @@
   networking.firewall = {
     trustedInterfaces = [
       "tailscale0"
-    ];
-  };
-
-  systemd.services.tailscaled-autoconnect = {
-    after = lib.mkForce [
-      "network-online.target"
-      "tailscaled.service"
-    ];
-    wantedBy = lib.mkForce [ "network-online.target" ];
-    wants = lib.mkForce [
-      "network-online.target"
-      "tailscaled.service"
     ];
   };
 }
