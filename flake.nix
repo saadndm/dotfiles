@@ -36,6 +36,7 @@
     nvim = {
       url = "path:./modules/home/common/nvim";
       inputs.nixpkgs.follows = "nixpkgs";
+      inputs.neovim-nightly-overlay.inputs.nixpkgs.follows = "nixpkgs";
     };
 
     catppuccin = {
