@@ -23,7 +23,7 @@
       opener = {
         mpv = [
           {
-            run = "mpv \"$@\"";
+            run = "mpv %s";
             desc = "MPV";
             orphan = true;
             for = "unix";
@@ -31,7 +31,7 @@
         ];
         imv = [
           {
-            run = "imv \"$@\"";
+            run = "imv %s";
             desc = "imv";
             orphan = true;
             for = "unix";
@@ -39,7 +39,7 @@
         ];
         pinta = [
           {
-            run = "pinta \"$@\"";
+            run = "pinta %s";
             desc = "Pinta";
             orphan = true;
             for = "unix";
@@ -47,7 +47,7 @@
         ];
         sioyek = [
           {
-            run = "sioyek \"$@\"";
+            run = "sioyek %s";
             desc = "Sioyek";
             orphan = true;
             for = "unix";
@@ -55,7 +55,7 @@
         ];
         xournalpp = [
           {
-            run = "xournalpp \"$@\"";
+            run = "xournalpp %s";
             desc = "Xournalpp";
             orphan = true;
             for = "unix";
