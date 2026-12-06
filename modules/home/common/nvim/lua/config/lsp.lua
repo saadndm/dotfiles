@@ -18,7 +18,6 @@ vim.lsp.enable({
   "tinymist",
   "gopls",
   "clangd",
-  "hls",
   "rust_analyzer",
   "jsonls",
   "bashls",

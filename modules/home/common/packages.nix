@@ -87,7 +87,6 @@
     pnpm
     clang
     clang-tools
-    ghc
     cargo
     rustc
     rustPlatform.bindgenHook

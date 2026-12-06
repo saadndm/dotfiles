@@ -37,9 +37,6 @@ inputs:
 
     clang-tools
 
-    haskell-language-server
-    ormolu
-
     rust-analyzer
     rustfmt
 

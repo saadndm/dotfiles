@@ -144,7 +144,10 @@
     hunspellDicts.uk_UA
     sunsetr
     bruno
-    jetbrains.idea
+    # reuse temurin for maven instead of openjdk 21 fallback
+    (intellij-idea.override {
+      maven = maven.override { jdk_headless = temurin-bin-25; };
+    })
     virt-manager
     (looking-glass-client.overrideAttrs (oldAttrs: {
       src = fetchFromGitHub {
